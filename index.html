@@ -49,6 +49,9 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 .tab[aria-pressed="true"]{background:#FFFFFF;color:#8E0B0B;border-color:#FFFFFF}
 .tab-count{font-size:13px;opacity:.7;font-variant-numeric:tabular-nums}
 .chip{padding:12px 20px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:17px;font-weight:500}
+.reveal{opacity:0;transform:translateY(24px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
@@ -78,7 +81,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
 <p style="margin: 0; font-size: 18px; font-weight: 500; color: #4A4D52">Senior Software Engineer · North America</p>
 </div>
-<h1 style="margin: 0; font-size: clamp(42px, 6.4vw, 88px); line-height: 1.04; font-weight: 600; letter-spacing: -0.03em; max-width: 1100px; text-wrap: balance">I build software that feels <span style="position: relative; display: inline-block; white-space: nowrap"><span id="dec-word">simple</span>,<span id="dec-scramble" aria-hidden="true" hidden style="position: absolute; left: 0; top: 0; white-space: nowrap"></span></span> and stays that way<span style="color: #8E0B0B">.</span></h1>
+<h1 style="margin: 0; font-size: clamp(48px, 7.6vw, 104px); line-height: 1.03; font-weight: 600; letter-spacing: -0.04em; max-width: 920px; text-wrap: balance">I build software that feels <span style="position: relative; display: inline-block; white-space: nowrap"><span id="dec-word">simple</span>,<span id="dec-scramble" aria-hidden="true" hidden style="position: absolute; left: 0; top: 0; white-space: nowrap"></span></span> and stays that way<span style="color: #8E0B0B">.</span></h1>
 <p style="margin: 0; font-size: clamp(20px, 2vw, 26px); line-height: 1.45; color: #4A4D52; max-width: 680px; text-wrap: pretty">Twelve years engineering end-to-end products, from the database up to the last pixel of the interface.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="pill pill-red" href="#work" style="background: #8E0B0B; color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px">See my work
@@ -125,7 +128,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 <section id="work" data-tone="3" style="background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 140px 24px; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
-<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<div class="reveal" style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 68px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance">Systems businesses run on.</h2>
 </div>
 <p style="flex: 1 1 380px; margin: 0; font-size: 20px; line-height: 1.55; color: #4A4D52; text-wrap: pretty">A few of the platforms I've helped build, what I owned on each, and what changed because of it.</p>
@@ -206,7 +209,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 <section id="how" data-tone="2" style="background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 140px 24px; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
-<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<div class="reveal" style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 68px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance">Agentic workflows that multiply my output.</h2>
 </div>
 <p style="flex: 1 1 380px; margin: 0; font-size: 20px; line-height: 1.55; color: #4A4D52; text-wrap: pretty">I build my own AI workflows for planning, execution and testing. They move the repetitive work fast, which frees my time for what matters: architecture, review and the craft that goes into every release.</p>
@@ -250,7 +253,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 <section id="craft" data-tone="1" style="background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 140px 24px; display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
-<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<div class="reveal" style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 68px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance">My own standards, on every line.</h2>
 </div>
 <p style="flex: 1 1 380px; margin: 0; font-size: 20px; line-height: 1.55; color: #4A4D52; text-wrap: pretty">AI makes me faster, but quality is on me. Whoever writes the first draft, every change I ship meets the same bar: clean, organized and built to work as a whole.</p>
@@ -291,7 +294,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 
 <section id="stack" data-tone="5" style="background: #8E0B0B; color: #FFFFFF; overflow: hidden">
 <div style="max-width: 1240px; margin: 0 auto; padding: 140px 24px 56px; display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end">
-<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
+<div class="reveal" style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 68px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance">The right tool for each layer.</h2>
 </div>
 <p style="flex: 1 1 380px; margin: 0; font-size: 20px; line-height: 1.55; color: #F7DADA; text-wrap: pretty">Deep in a few, fluent in many. Here's what I lead with, and everything else I've shipped with.</p>
@@ -334,7 +337,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 
 <section id="experience" data-tone="4" style="background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 140px 24px; display: flex; flex-direction: column; gap: 56px">
-<div style="display: flex; flex-direction: column; gap: 20px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 20px">
 <h2 style="margin: 0; font-size: clamp(38px, 5vw, 68px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em; max-width: 820px; text-wrap: balance">A decade-plus of shipping.</h2>
 </div>
 <div style="display: flex; flex-direction: column">
@@ -378,7 +381,7 @@ a{color:#18191B}a:hover{color:#8E0B0B}
 
 <section id="contact" data-tone="6" style="background: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 120px 24px 48px">
-<div style="background: #18191B; color: #F6F4EF; border-radius: 48px; padding: clamp(40px, 7vw, 104px); display: flex; flex-direction: column; gap: 36px">
+<div class="reveal" style="background: #18191B; color: #F6F4EF; border-radius: 48px; padding: clamp(40px, 7vw, 104px); display: flex; flex-direction: column; gap: 36px">
 <h2 style="margin: 0; font-size: clamp(44px, 7vw, 100px); line-height: 0.98; font-weight: 600; letter-spacing: -0.045em; max-width: 900px; text-wrap: balance">Interested in working together<span style="color: #D42A2A">?</span></h2>
 <p style="margin: 0; font-size: 21px; line-height: 1.5; color: #C9CBCF; max-width: 560px; text-wrap: pretty">I'm open to full-time roles and freelance projects. Book a time, send a note, or grab my résumé.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
@@ -504,6 +507,21 @@ a{color:#18191B}a:hover{color:#8E0B0B}
     });
   }
   select('frontend');
+
+  // Reveal section intros as they scroll into view, once each.
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
 })();
 </script>
 </body>
