@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-12-06T19:33:47.624Z",
         "reason": "deliberate secondary-tier dimming on an aria-hidden decorative marquee row, not the sole content (accessible list added separately)"
+      },
+      {
+        "rule": "marketing-buzzword",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T19:35:47.482Z",
+        "reason": "literal/factual use describing an actual legacy-to-new platform migration, not marketing puffery"
       }
     ]
   }
